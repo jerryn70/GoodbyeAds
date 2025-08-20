@@ -273787,7 +273787,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 xowkrw.mundijeux.fr
 0.0.0.0 xoyrxawri.com
 0.0.0.0 xp.allianz.de
-0.0.0.0 xp.apple.com
 0.0.0.0 xp.umeng.com
 0.0.0.0 xp1.zedo.com
 0.0.0.0 xp2.zedo.com
